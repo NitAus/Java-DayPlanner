@@ -8,6 +8,17 @@ DayPlanner was developed as part of **Object-Oriented Programming** at the Unive
 
 The application uses Java Swing to provide an interactive interface for managing activities. It demonstrates object-oriented programming, inheritance, polymorphism, exception handling, collections, and file management.
 
+## Screenshots
+
+### Welcome Screen
+<img src="screenshots/welcome.png" width="550" alt="DayPlanner Welcome Screen">
+
+### Add Activity
+<img src="screenshots/add-activity.png" width="550" alt="DayPlanner Add Activity Screen">
+
+### Search Activities
+<img src="screenshots/search.png" width="550" alt="DayPlanner Search Activities Screen">
+
 ## Technologies Used
 
 - **Java** – Application development
